@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+*.war
+.env
+application-prod.properties
+.DS_Store
+.idea/
+*.iml
