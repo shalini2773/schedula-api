@@ -1,5 +1,8 @@
 # Schedula - Event Management REST API
 
+## Live API
+Base URL: https://schedula-api-tbk8.onrender.com
+
 A production-ready REST API built with Spring Boot that allows users to create, manage and register for events with secure JWT authentication.
 
 ## Tech Stack
